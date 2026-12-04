@@ -176,6 +176,7 @@ Covers 23 categories across ticketing, live chat, knowledge bases, AI agents, IT
 - [Aha! Ideas](https://www.aha.io/ideas/overview) - Idea management from the Aha! product-management suite (paid; SaaS).
 - [Canny](https://canny.io) - Public feature-request boards and roadmap voting (freemium; SaaS).
 - [Feature Upvote](https://featureupvote.com) - Simple feature-voting boards for product teams (paid; SaaS).
+  - [FeedLog](https://feedlog.ai/) - Captures feature requests from support conversations and organizes them on feedback boards (open source; SaaS/self-hosted).
 - [Fider](https://fider.io) - Open-source feedback boards you can self-host (free; open source; self-hosted).
 - [Frill](https://frill.co) - Feedback widgets, roadmap, and changelog (paid; SaaS).
 - [Nolt](https://nolt.io) - Clean, minimalist feedback and voting boards (paid; SaaS).
