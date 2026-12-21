@@ -224,6 +224,7 @@ Covers 23 categories across ticketing, live chat, knowledge bases, AI agents, IT
 - [MaestroQA](https://www.maestroqa.com) - Quality-assurance and coaching platform for support (paid; SaaS).
 - [Pathlight](https://www.pathlight.com) - Performance-management and coaching for customer-facing teams (paid; SaaS).
 - [Sisense](https://www.sisense.com) - Embeddable analytics platform used for customer-facing support metrics (paid; SaaS).
+- [Support Reply Guard](https://support-reply-guard.dodamy-official.workers.dev) - Local Python checker and 60 tested reply templates for e-commerce support, with 21 rules for placeholders, promises and missing signatures (freemium; open source; self-hosted).
 - [SupportLogic](https://www.supportlogic.com) - Support experience and escalation prediction powered by NLP (paid; SaaS).
 - [Tableau](https://www.tableau.com) - Widely used BI tool for building custom support dashboards (paid; SaaS / self-hosted).
 
