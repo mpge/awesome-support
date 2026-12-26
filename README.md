@@ -86,6 +86,7 @@ Covers 23 categories across ticketing, live chat, knowledge bases, AI agents, IT
 - [BookStack](https://www.bookstackapp.com) - Self-hosted wiki-style platform organized into books and chapters (free; open source; self-hosted).
 - [Confluence](https://www.atlassian.com/software/confluence) - Atlassian team workspace widely used for internal KBs (paid; SaaS / self-hosted).
 - [Document360](https://document360.com) - Dedicated knowledge-base platform with analytics and AI search (paid; SaaS).
+- [Galdo](https://getgaldo.com) - Automatically turns how support agents solve tickets in the browser into step-by-step guides (freemium; SaaS / self-hosted).
 - [GitBook](https://www.gitbook.com) - Modern docs platform popular with developer-first teams (freemium; SaaS).
 - [HelpDocs](https://www.helpdocs.io) - Lightweight knowledge-base tool focused on writing experience (paid; SaaS).
 - [MadCap Flare](https://www.madcapsoftware.com/products/flare/) - Enterprise technical-authoring and single-sourcing platform (paid; self-hosted).
